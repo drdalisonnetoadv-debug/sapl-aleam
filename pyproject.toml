@@ -1,0 +1,17 @@
+[project]
+name = "sapl-aleam"
+version = "1.0.0"
+description = "Conexão de consulta ao SAPL da Assembleia Legislativa do Estado do Amazonas"
+requires-python = ">=3.9"  # removeprefix exige 3.9+
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp"]
+
+[project.scripts]
+sapl-aleam = "sapl_aleam.cli:main"
+sapl-aleam-mcp = "sapl_aleam.mcp_server:mcp.run"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
